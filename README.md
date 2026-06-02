@@ -4,7 +4,7 @@ This repository hosting a lightweight, client-side engineering calculator design
 
 ## 🚀 Live Demo
 You can access the hosted interactive application directly via GitHub Pages:
-👉 **[Launch the Basic Calculator Live Webapp](https://你的用户名.github.io/bimetallic-wire-value-calculator/)**
+👉 **[Launch the Basic Calculator Live Webapp](https://alexcheng9605-lgtm.github.io/bimetallic-wire-value-calculator/)**
 
 ## 📊 Limitations & Advanced Upgrades
 This basic open-source version operates on simplified geometric volume equations and standard density constants. It does not account for:
